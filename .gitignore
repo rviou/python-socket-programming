@@ -1,0 +1,13 @@
+# TLS key and certificate: generate your own locally, never commit them
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# IDE and OS files
+.idea/
+.DS_Store
+__MACOSX/
